@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Huellas en el corazón</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css">
+    <style>
+    :root {
+        --bs-primary: #b388eb;     
+        --bs-primary-rgb: 179,136,235;
+    }
+</style>
+
+
+
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+
+                <i class="bi bi-chat-heart"></i> Huellas en el corazón
+            </a>
+            
+            <button class="navbar-toggler " type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#inicio"><i class="bi bi-house-heart-fill"></i> Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#productos"><i class="bi bi-bag-check-fill"></i> Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#categorias"><i class="bi bi-box2-fill"></i> Categorías</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#ofertas"><i class="bi bi-basket3-fill"></i> Ofertas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto"><i class="bi bi-person-rolodex"></i> Contacto</a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex">
+                    <a href="#" class="btn btn-outline-light me-2">
+                        <i class="bi bi-cart3"></i>
+                        <span class="badge bg-danger">3</span>
+                    </a>
+                    <a href="#" class="btn btn-light">
+                        <i class="bi bi-person-circle"></i> Mi cuenta
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="py-5 mt-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold text-primary mb-3">Todo lo que Nuestros Peluditos Necesitan  <i class="bi bi-emoji-heart-eyes"></i></h1>
+                    <p class="lead mb-4">En nuestra tienda encontrarás todo para el bienestar de los perros 🐶🐾. Contamos con perritos, casitas cómodas, juguetes divertidos, atención veterinaria y servicio de spa, todo en un solo lugar para cuidar y consentir a nuestros peluditos. 💙✨.</p>
+                    <div class="mt-4">
+    <a href="#productos" class="btn btn-dark btn-lg me-3">
+        <i class="bi bi-cart3"></i>
+        Ver productos
+    </a>
+
+    <a href="#ofertas" class="btn btn-outline-dark btn-lg">
+        Ofertas especiales
+    </a>
+</div>
+                </div>
+                <div class="col-lg-6">
+                    <div id="carouselHero" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselHero" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#carouselHero" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#carouselHero" data-bs-slide-to="2"></button>
+                        </div>
+                        <div class="carousel-inner rounded-3 shadow">
+                            <div class="carousel-item active">
+                                <img src="https://media.istockphoto.com/id/1483354684/es/foto/un-perro-cachorro-mat%C3%B3n-americano.jpg?s=612x612&w=0&k=20&c=qFp_6nCL15NJerB29_WApLgzbra4sQH62dC9pcxYYEA=" class="d-block w-100" alt="Laptops y tablets" height="380px">
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                                    <h5>Pitbull</h5>
+                                    <p>Dulce, leal y lleno de amor. Fuerte por fuera, una ternura por dentro.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://dinastiacachorros.com.co/wp-content/uploads/2024/06/Img-Dinastia-del-Cachorro-RazaIndividual-Home-Bulldog-Frances-Fluffy.png" class="d-block w-100" alt="Smartphones" height="380px">
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                                    <h5>Bulldog Frances</h5>
+                                    <p>Pequeño, divertido y muy cariñoso.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/609e76f235b13057067659.jpg" class="d-block w-100" alt="Audífonos" height="380px">
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                                    <h5>Olde English Bulldogge</h5>
+                                    <p>Tranquilo, noble y súper tierno.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselHero" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselHero" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="categorias" class="py-5 bg-white">
+        <div class="container">
+            <h2 class="text-center mb-5 text-primary">Categorías Destacadas</h2>
+            
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="card border-0 shadow-sm h-100 text-center">
+                        <div class="card-body">
+                            <div class="display-1 text-primary mb-3">
+                                <i class="bi bi-house-heart"></i>
+                            
+                            </div>
+                            
+                            <h5 class="card-title">Casitas </h5>
+                            <p class="card-text">Un hogar para tu amigito  </i></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-3">
+                    <div class="card border-0 shadow-sm h-100 text-center">
+                        <div class="card-body">
+                            <div class="display-1 text-primary mb-3">
+                                <i class="bi bi-flower3"></i>
+                            </div>
+                            <h5 class="card-title">Spa para Perritos</h5>
+                            <p class="card-text">Cuidado, limpieza y relajación.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-3">
+                    <div class="card border-0 shadow-sm h-100 text-center">
+                        <div class="card-body">
+                            <div class="display-1 text-primary mb-3">
+                               <i class="bi bi-bandaid"></i>
+                            </div>
+                            <h5 class="card-title">Salud para tu perrito</h5>
+                            <p class="card-text">Bienestar y cuidado veterinario.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-3">
+                    <div class="card border-0 shadow-sm h-100 text-center">
+                        <div class="card-body">
+                            <div class="display-1 text-primary mb-3">
+                                <i class="bi bi-balloon-heart-fill"></i>
+                            </div>
+                            <h5 class="card-title">Adopción</h5>
+                            <p class="card-text">Dale un hogar a un amigo fiel.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="productos" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 text-primary">Productos Destacados</h2>
+            
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <span class="badge bg-danger position-absolute top-0 end-0 m-2">-15%</span>
+                        <img src="https://m.media-amazon.com/images/I/61FkzBr8u1L._AC_.jpg" class="card-img-top" alt="juguete" width="150px" height="170px">
+                        <div class="card-body">
+                            <h5 class="card-title">Pelota de juguetes</h5>
+                            <p class="card-text text-muted">Pelota resistente y divertida, perfecta para jugar, morder y mantener al perrito activo.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <span class="fs-4 fw-bold text-primary">$42.000</span>
+                                    <span class="text-decoration-line-through text-muted ms-2">$50.000</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <button class="btn btn-dark w-100">
+                                <i class="bi bi-cart-plus me-2"></i>Añadir al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="https://i.pinimg.com/originals/c0/ff/60/c0ff60030bcb88a96c71a463ba2eab25.jpg" class="card-img-top" alt="casita_perro" width="150px" height="170px">
+                        <div class="card-body">
+                            <h5 class="card-title">Casita</h5>
+                            <p class="card-text text-muted">Casa de madera de dos pisos, resistente y cómoda, ideal para que el perrito descanse seguro.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <span class="fs-4 fw-bold text-primary">$1.500.000</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <button class="btn btn-dark w-100">
+                                <i class="bi bi-cart-plus me-2"></i>Añadir al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <span class="badge bg-danger position-absolute top-0 end-0 m-2">-20%</span>
+                        <img src="https://www.elespectador.com/resizer/v2/XQ5OB4SRZ5B5LD7S7QIRCLHTVY.jpg?auth=a69edf8bc4a7bcb75af1f456d43fb78c7edb6559de6a1094499b5239d8bce5c0&width=910&height=606&smart=true&quality=70" class="card-img-top" alt="perro de raza" width="150px" height="170px">
+                        <div class="card-body">
+                            <h5 class="card-title">Dóberman</h5>
+                            <p class="card-text text-muted">Dóberman con dos años de edad . Perrito fuerte, inteligente y leal, ideal para la protección del hogar y la compañía diaria.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <span class="fs-4 fw-bold text-primary">$1.800.000</span>
+                                    <span class="text-decoration-line-through text-muted ms-2">$2.000.000</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <button class="btn btn-dark w-100">
+                                <i class="bi bi-cart-plus me-2"></i>Añadir al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="https://www.natfy.com/blog/wp-content/uploads/2021/08/spa.jpg" alt="spa_perros" width="250px" height="170px">
+                        <div class="card-body">
+                            <h5 class="card-title">spa para perritos</h5>
+                            <p class="card-text text-muted">Baños relajantes y cuidado especial para consentir a nuestros perritos y mantenerlos felices y saludables.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <span class="fs-4 fw-bold text-primary">$45.000</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <button class="btn btn-dark w-100">
+                                <i class="bi bi-cart-plus me-2"></i>Añadir al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-dark btn-lg">
+                    <i class="bi bi-grid-3x3-gap me-2"></i>Ver todos los productos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="ofertas" class="py-5 bg-white">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-md-8">
+                    <h2 class="text-primary">Ofertas Especiales</h2>
+                    <p class="lead">Disfruta nuestras ofertas especiales por tiempo limitado y obtén hasta un 30% de descuento en productos seleccionados. 🐾✨.</p>
+                </div>
+                <div class="col-md-4 text-end">
+                    <div class="bg-primary text-white p-3 rounded shadow">
+                       <h5 class="mb-2 text-center">Oferta termina en:</h5>
+                        <div class="d-flex justify-content-center mb-2">
+                            <div class="text-center mx-2">
+                                <div id="countdown-days" class="fs-3 fw-bold">03</div>
+                                <div class="small">Días</div>
+                            </div>
+                            <div class="text-center mx-2">
+                                <div id="countdown-hours" class="fs-3 fw-bold">12</div>
+                                <div class="small">Horas</div>
+                            </div>
+                            <div class="text-center mx-2">
+                                <div id="countdown-minutes" class="fs-3 fw-bold">45</div>
+                                <div class="small">Min</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-lg overflow-hidden">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <img src="https://storage.mlcdn.com/account_image/514497/DlXBvMh5SYtamZrk78bYq0lK4Q07TBevFma1Fzc0.jpg" class="img-fluid h-100" alt="bulldog frances">
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body">
+                                    <span class="badge bg-danger mb-2">OFERTA</span>
+                                    <h4 class="card-title">Bulldog frances🐶</h4>
+                                    <p class="card-text">Cachorro sano, juguetón y muy cariñoso, ideal para compañía y familia. Criado con amor, listo para llenar tu hogar de alegría y ternura 💕.</p>
+                                    <div class="d-flex align-items-center mb-3">
+                                        <span class="fs-3 fw-bold text-primary">$924.000</span>
+                                        <span class="text-decoration-line-through text-muted fs-5 ms-3">$1.200.000</span>
+                                        <span class="badge bg-danger ms-3">-23%</span>
+                                    </div>
+                                    <button class="btn btn-dark w-100">
+                                        <i class="bi bi-basket me-2"></i>Aprovechar oferta
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-lg overflow-hidden">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <img src="https://ceba.com.co/cdn/shop/files/Sintitulo-1_3b7ce75f-c50f-4a81-affe-240de62ce591.jpg?v=1684516876" class="img-fluid h-100" alt="Parlante Bluetooth">
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body">
+                                    <span class="badge bg-danger mb-2">OFERTA</span>
+                                    <h4 class="card-title">Juguete interactivo para perritos🦴</h4>
+                                    <p class="card-text">Resistente y colorido, ideal para entretener y mantener activo a tu peludito de forma segura. 💛🐶.</p>
+                                    <div class="d-flex align-items-center mb-3">
+                                        <span class="fs-3 fw-bold text-primary">$52.500</span>
+                                        <span class="text-decoration-line-through text-muted fs-5 ms-3">$70.000</span>
+                                        <span class="badge bg-danger ms-3">-25%</span>
+                                    </div>
+                                    <button class="btn btn-dark w-100">
+                                        <i class="bi bi-basket me-2"></i>Aprovechar oferta
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto" class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h3 class="text-primary mb-3">
+                        <i class="bi bi-chat-heart"></i>Huellas en el corazón
+
+                    </h3>
+                    <p>somos un espacio dedicado al amor y cuidado de los perros 🐾🐶. Ofrecemos productos, servicios y bienestar para consentir a nuestros peluditos y acompañarlos en cada etapa de su vida.</p>
+                    <div class="d-flex mt-4">
+                        <a href="#" class="text-white me-3 fs-5">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="text-white me-3 fs-5">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="#" class="text-white me-3 fs-5">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+                        <a href="#" class="text-white fs-5">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <h5 class="mb-3">Enlaces rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#inicio" class="text-white-50 text-decoration-none">Inicio</a></li>
+                        <li class="mb-2"><a href="#productos" class="text-white-50 text-decoration-none">Productos</a></li>
+                        <li class="mb-2"><a href="#categorias" class="text-white-50 text-decoration-none">Categorías</a></li>
+                        <li class="mb-2"><a href="#ofertas" class="text-white-50 text-decoration-none">Ofertas</a></li>
+                        <li><a href="#contacto" class="text-white-50 text-decoration-none">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-4">
+                    <h5 class="mb-3">Contacto</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt text-primary me-2"></i>
+                            Carrera 111 #30-33 
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone text-primary me-2"></i>
+                            (01) 798-0092
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-envelope text-primary me-2"></i>
+                            huellasenelcorazon000@gmail.com
+                        </li>
+                        <li>
+                            <i class="bi bi-clock text-primary me-2"></i>
+                            Lunes a Viernes: 9:00 a. m. – 6:00 p. m.
+Sábados: 9:00 a. m. – 4:00 p. m.
+Domingos y festivos: Cerrado
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="bg-secondary mt-4">
+            
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <p class="mb-0 text-white-50">© 2024 Huellas en el corazón
+. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <img src="https://img.icons8.com/color/48/000000/visa.png" alt="Visa" class="me-2" height="30">
+                    <img src="https://img.icons8.com/color/48/000000/mastercard.png" alt="Mastercard" class="me-2" height="30">
+                    <img src="https://img.icons8.com/color/48/000000/paypal.png" alt="PayPal" class="me-2" height="30">
+                    <img src="https://img.icons8.com/color/48/000000/amex.png" alt="American Express" height="30">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+   
+   <script>
+        document.addEventListener('DOMContentLoaded', function() {
+
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if(targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if(targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 70,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+            
+            window.addEventListener('scroll', function() {
+                let current = '';
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    
+                    if(pageYOffset >= (sectionTop - 100)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if(link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+
+            function startCountdown() {
+
+                const endDate = new Date();
+                endDate.setDate(endDate.getDate() + 3); 
+                endDate.setHours(endDate.getHours() + 12); 
+                endDate.setMinutes(endDate.getMinutes() + 45);
+                
+                function updateCountdown() {
+                    const now = new Date().getTime();
+                    const distance = endDate - now;
+                    
+                    
+                    if (distance < 0) {
+                        document.getElementById('countdown-days').textContent = '00';
+                        document.getElementById('countdown-hours').textContent = '00';
+                        document.getElementById('countdown-minutes').textContent = '00';
+                        return;
+                    }
+                    
+                    
+                    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                    
+                    
+                    document.getElementById('countdown-days').textContent = days.toString().padStart(2, '0');
+                    document.getElementById('countdown-hours').textContent = hours.toString().padStart(2, '0');
+                    document.getElementById('countdown-minutes').textContent = minutes.toString().padStart(2, '0');
+                }
+
+                updateCountdown();
+
+                setInterval(updateCountdown, 1000);
+            }
+
+            startCountdown();
+        });
+    </script>
+</body>
+</html>
